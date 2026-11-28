@@ -1,0 +1,45 @@
+[
+  {"id": "kan_bet", "name": "כאן ב", "color": "#0D47A1", "urls": [
+    "https://playerservices.streamtheworld.com/api/livestream-redirect/KAN_BET.mp3",
+    "https://r.il.cdn-redge.media/livehls/oil/kancdn-live/live/radio/kan_reshet_bet/live.livx/playlist.m3u8?renditions"]},
+  {"id": "kan_gimel", "name": "כאן גימל", "color": "#0D47A1", "urls": [
+    "https://playerservices.streamtheworld.com/api/livestream-redirect/KAN_GIMMEL.mp3"]},
+  {"id": "glz", "name": "גלי צה\"ל", "color": "#1B5E20", "urls": [
+    "https://glzwizzlv.bynetcdn.com/glz_mp3",
+    "https://api.bynetcdn.com/Redirector/glz/glz/ICE-LIVE"]},
+  {"id": "glglz", "name": "גלגלצ", "color": "#1B5E20", "urls": [
+    "https://glzwizzlv.bynetcdn.com/glglz_mp3",
+    "https://api.bynetcdn.com/Redirector/glz/glglz/ICE-LIVE"]},
+  {"id": "fm103", "name": "103FM", "color": "#4A148C", "urls": [
+    "https://cdn.cybercdn.live/103FM/Live/icecast.audio"]},
+  {"id": "kan_88", "name": "כאן 88", "color": "#0D47A1", "urls": [
+    "https://playerservices.streamtheworld.com/api/livestream-redirect/KAN_88.mp3",
+    "https://kancdn.medonecdn.net/livehls/oil/kancdn-live/live/radio/kan_88/live.livx/playlist.m3u8?renditions"]},
+  {"id": "eco99", "name": "אקו 99", "color": "#4A148C", "urls": [
+    "https://eco01.livecdn.biz/ecolive/99fm_aac/icecast.audio"]},
+  {"id": "fm102", "name": "רדיו תל אביב 102", "color": "#4A148C", "urls": [
+    "https://102.livecdn.biz/102fm_aac"]},
+  {"id": "radius100", "name": "רדיוס 100", "color": "#4A148C", "urls": [
+    "https://cdn.cybercdn.live/Radios_100FM/Audio/icecast.audio"]},
+  {"id": "galei_israel", "name": "גלי ישראל", "color": "#4A148C", "urls": [
+    "https://cdn.cybercdn.live/Galei_Israel/Live/icecast.audio"]},
+  {"id": "kol_chai", "name": "קול חי", "color": "#3E2723", "urls": [
+    "https://live.kcm.fm/live-new",
+    "https://media2.93fm.co.il/live-new"]},
+  {"id": "kol_barama", "name": "קול ברמה", "color": "#3E2723", "urls": [
+    "https://cdn.cybercdn.live/Kol_Barama/Live_Audio/icecast.audio",
+    "http://kb.cdnwz.net/kol_barama"]},
+  {"id": "kan_tarbut", "name": "כאן תרבות", "color": "#0D47A1", "urls": [
+    "https://playerservices.streamtheworld.com/api/livestream-redirect/KAN_TARBUT.mp3"]},
+  {"id": "kan_moreshet", "name": "כאן מורשת", "color": "#0D47A1", "urls": [
+    "https://playerservices.streamtheworld.com/api/livestream-redirect/KAN_MORESHET.mp3",
+    "https://kancdn.medonecdn.net/livehls/oil/kancdn-live/live/radio/kan_moreshet/live.livx/playlist.m3u8?renditions"]},
+  {"id": "kan_music", "name": "כאן קול המוזיקה", "color": "#0D47A1", "urls": [
+    "https://playerservices.streamtheworld.com/api/livestream-redirect/KAN_KOL_HAMUSICA.mp3"]},
+  {"id": "kan_reka", "name": "כאן רקע", "color": "#0D47A1", "urls": [
+    "https://playerservices.streamtheworld.com/api/livestream-redirect/KAN_REKA.mp3",
+    "https://kancdn.medonecdn.net/livehls/oil/kancdn-live/live/radio/kan_reka/live.livx/playlist.m3u8?renditions"]},
+  {"id": "ch14", "name": "ערוץ 14", "color": "#263238", "urls": [
+    "https://r.il.cdn-redge.media/livehls/oil/ch14/live/ch14/live.livx/playlist.m3u8?audioId=1",
+    "https://n-121-5.il.cdn-redge.media/livehls/oil/ch14/live/ch14/live.livx/playlist.m3u8?bitrate=1928000&audioId=1"]}
+]
